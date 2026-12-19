@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>hoozuki</title>
-  <path fill="#2149a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#3b8cd8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#18247b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#296fd1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M24 36a16 16 0 1 1 2 13 M22 26v12h12 M40 32v9l6 4" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>hoozuki — A lantern fruit and its curling stem</title>
+  <path stroke="#4B914A" stroke-width="5" fill="none" d="M46 37Q43 5 74 7"/>
+  <path fill="#8DBB45" d="M47 23Q17 4 8 23 20 42 47 23Z"/>
+  <path fill="#EB4F2C" d="M48 29C-4 15 10 71 49 95 91 73 101 16 48 29Z"/>
+  <path fill="#FF9C21" d="M48 29Q20 50 49 95 80 45 48 29Z"/>
+  <path stroke="#C3382E" stroke-width="3" fill="none" d="M48 30 49 91"/>
 </svg>
