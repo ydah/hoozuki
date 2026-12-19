@@ -1,4 +1,27 @@
-# Hoozuki (鬼灯) [![Gem Version](https://badge.fury.io/rb/hoozuki.svg)](https://badge.fury.io/rb/hoozuki) [![CI](https://github.com/ydah/hoozuki/actions/workflows/ci.yml/badge.svg)](https://github.com/ydah/hoozuki/actions/workflows/ci.yml)
+<div align="center">
+
+# Hoozuki (鬼灯)
+
+<p align="center">
+  <a href="https://rubygems.org/gems/hoozuki"><img src="https://img.shields.io/gem/v/hoozuki?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/hoozuki"><img src="https://img.shields.io/gem/dt/hoozuki?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="hoozuki.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2"></a>
+  <a href="https://github.com/ydah/hoozuki/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/hoozuki/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/hoozuki/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/hoozuki/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/hoozuki/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/hoozuki/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
+  <a href="https://github.com/ydah/hoozuki/issues"><img src="https://img.shields.io/github/issues/ydah/hoozuki?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#license">License</a>
+</p>
+
+</div>
 
 A hobby regex engine written in Ruby. Designed to be simple and efficient for educational purposes.
 Currently supports 2 engines:
