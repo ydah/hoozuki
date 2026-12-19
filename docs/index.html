@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore regular expressions in Ruby | hoozuki</title>
+  <meta name="description" content="A hobby regex engine written in Ruby. Designed to be simple and efficient for educational purposes.">
+  <link rel="icon" href="./gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="./"><img src="./gem.svg" width="36" height="36" alt="">hoozuki</a>
+    <a href="https://github.com/ydah/hoozuki">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <h1>Explore regular expressions in Ruby</h1>
+    <p>A hobby regex engine written in Ruby. Designed to be simple and efficient for educational purposes.</p>
+    <div class="actions">
+      <a class="primary" href="#start">Get started <span aria-hidden="true">→</span></a>
+      <a href="https://github.com/ydah/hoozuki#readme">Read the docs</a>
+    </div>
+  </div>
+  <div class="start" id="start">
+    <section>
+      <h2>Quick start</h2>
+      <p>Install from RubyGems with Ruby ≥ 3.2.</p>
+      <pre><code>gem install hoozuki</code></pre>
+      <a href="https://github.com/ydah/hoozuki#installation">Installation on GitHub</a>
+      <a href="https://rubygems.org/gems/hoozuki">Releases on RubyGems</a>
+    </section>
+    <section class="example">
+      <h2>Example <small>Ruby</small></h2>
+      <pre tabindex="0"><code>require 'hoozuki'
+regex = Hoozuki.new('a(bc|de)*f') # Or Hoozuki.new('a(bc|de)*f', engine: :dfa) for DFA based engine
+regex.match?('abcdef') # =&gt; true
+regex.match?('adef')   # =&gt; true
+regex.match?('xyz')    # =&gt; false</code></pre>
+      <a href="https://github.com/ydah/hoozuki#usage">View example on main <span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/hoozuki">RubyGems</a>
+  <a href="https://github.com/ydah/hoozuki#readme">README</a>
+  <a href="https://github.com/ydah/hoozuki/issues">Issues</a>
+</footer>
+</body>
+</html>
